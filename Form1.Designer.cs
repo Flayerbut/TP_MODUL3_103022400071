@@ -28,12 +28,200 @@
         /// </summary>
         private void InitializeComponent()
         {
-            components = new System.ComponentModel.Container();
+            textBox = new TextBox();
+            btn1 = new Button();
+            button2 = new Button();
+            btn2 = new Button();
+            btn3 = new Button();
+            btn4 = new Button();
+            btn5 = new Button();
+            btn6 = new Button();
+            btn7 = new Button();
+            btn8 = new Button();
+            btn9 = new Button();
+            btnPlus = new Button();
+            btn0 = new Button();
+            btnEquals = new Button();
+            SuspendLayout();
+            // 
+            // textBox
+            // 
+            textBox.Font = new Font("Segoe UI", 20F);
+            textBox.Location = new Point(12, 12);
+            textBox.Name = "textBox";
+            textBox.Size = new Size(456, 52);
+            textBox.TabIndex = 0;
+            textBox.TextAlign = HorizontalAlignment.Right;
+            // 
+            // btn1
+            // 
+            btn1.Location = new Point(12, 70);
+            btn1.Name = "btn1";
+            btn1.Size = new Size(148, 75);
+            btn1.TabIndex = 1;
+            btn1.Text = "1";
+            btn1.UseVisualStyleBackColor = true;
+            btn1.Click += btn1_Click;
+            // 
+            // button2
+            // 
+            button2.Location = new Point(212, 326);
+            button2.Name = "button2";
+            button2.Size = new Size(0, 0);
+            button2.TabIndex = 2;
+            button2.Text = "button2";
+            button2.UseVisualStyleBackColor = true;
+            // 
+            // btn2
+            // 
+            btn2.Location = new Point(166, 70);
+            btn2.Name = "btn2";
+            btn2.Size = new Size(148, 75);
+            btn2.TabIndex = 3;
+            btn2.Text = "2";
+            btn2.UseVisualStyleBackColor = true;
+            btn2.Click += btn2_Click;
+            // 
+            // btn3
+            // 
+            btn3.Location = new Point(320, 70);
+            btn3.Name = "btn3";
+            btn3.Size = new Size(148, 75);
+            btn3.TabIndex = 4;
+            btn3.Text = "3";
+            btn3.UseVisualStyleBackColor = true;
+            btn3.Click += btn3_Click;
+            // 
+            // btn4
+            // 
+            btn4.Location = new Point(12, 151);
+            btn4.Name = "btn4";
+            btn4.Size = new Size(148, 75);
+            btn4.TabIndex = 5;
+            btn4.Text = "4";
+            btn4.UseVisualStyleBackColor = true;
+            btn4.Click += btn4_Click;
+            // 
+            // btn5
+            // 
+            btn5.Location = new Point(166, 151);
+            btn5.Name = "btn5";
+            btn5.Size = new Size(148, 75);
+            btn5.TabIndex = 6;
+            btn5.Text = "5";
+            btn5.UseVisualStyleBackColor = true;
+            btn5.Click += btn5_Click;
+            // 
+            // btn6
+            // 
+            btn6.Location = new Point(320, 151);
+            btn6.Name = "btn6";
+            btn6.Size = new Size(148, 75);
+            btn6.TabIndex = 7;
+            btn6.Text = "6";
+            btn6.UseVisualStyleBackColor = true;
+            btn6.Click += btn6_Click;
+            // 
+            // btn7
+            // 
+            btn7.Location = new Point(12, 232);
+            btn7.Name = "btn7";
+            btn7.Size = new Size(148, 75);
+            btn7.TabIndex = 8;
+            btn7.Text = "7";
+            btn7.UseVisualStyleBackColor = true;
+            btn7.Click += btn7_Click;
+            // 
+            // btn8
+            // 
+            btn8.Location = new Point(166, 232);
+            btn8.Name = "btn8";
+            btn8.Size = new Size(148, 75);
+            btn8.TabIndex = 9;
+            btn8.Text = "8";
+            btn8.UseVisualStyleBackColor = true;
+            btn8.Click += btn8_Click;
+            // 
+            // btn9
+            // 
+            btn9.Location = new Point(320, 232);
+            btn9.Name = "btn9";
+            btn9.Size = new Size(148, 75);
+            btn9.TabIndex = 10;
+            btn9.Text = "9";
+            btn9.UseVisualStyleBackColor = true;
+            btn9.Click += btn9_Click;
+            // 
+            // btnPlus
+            // 
+            btnPlus.Location = new Point(12, 313);
+            btnPlus.Name = "btnPlus";
+            btnPlus.Size = new Size(148, 75);
+            btnPlus.TabIndex = 11;
+            btnPlus.Text = "+";
+            btnPlus.UseVisualStyleBackColor = true;
+            btnPlus.Click += btnPlus_Click;
+            // 
+            // btn0
+            // 
+            btn0.Location = new Point(166, 313);
+            btn0.Name = "btn0";
+            btn0.Size = new Size(148, 75);
+            btn0.TabIndex = 12;
+            btn0.Text = "0";
+            btn0.UseVisualStyleBackColor = true;
+            btn0.Click += btn0_Click;
+            // 
+            // btnEquals
+            // 
+            btnEquals.Location = new Point(320, 313);
+            btnEquals.Name = "btnEquals";
+            btnEquals.Size = new Size(148, 75);
+            btnEquals.TabIndex = 13;
+            btnEquals.Text = "=";
+            btnEquals.UseVisualStyleBackColor = true;
+            btnEquals.Click += btnEquals_Click;
+            // 
+            // Form1
+            // 
+            AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(800, 450);
+            ClientSize = new Size(496, 402);
+            Controls.Add(btnEquals);
+            Controls.Add(btn0);
+            Controls.Add(btnPlus);
+            Controls.Add(btn9);
+            Controls.Add(btn8);
+            Controls.Add(btn7);
+            Controls.Add(btn6);
+            Controls.Add(btn5);
+            Controls.Add(btn4);
+            Controls.Add(btn3);
+            Controls.Add(btn2);
+            Controls.Add(button2);
+            Controls.Add(btn1);
+            Controls.Add(textBox);
+            Name = "Form1";
             Text = "Form1";
+            ResumeLayout(false);
+            PerformLayout();
         }
 
         #endregion
+
+        private TextBox textBox;
+        private Button btn1;
+        private Button button2;
+        private Button btn2;
+        private Button btn3;
+        private Button btn4;
+        private Button btn5;
+        private Button btn6;
+        private Button btn7;
+        private Button btn8;
+        private Button btn9;
+        private Button btnPlus;
+        private Button btn0;
+        private Button btnEquals;
     }
 }
